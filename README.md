@@ -1,11 +1,8 @@
-<a href="https://muhammedorhantekin.github.io"><img src="https://muhammedorhantekin.github.io/assets/github/banner.webp" alt="Muhammed Orhantekin, Computer Engineer" width="100%"></a>
+<a href="https://muhammedorhantekin.github.io"><img src="https://muhammedorhantekin.github.io/assets/github/cover.webp" alt="Muhammed Orhantekin, Computer Engineer" width="100%"></a>
 
-I'm a computer engineer who graduated from Ege University. I work on backend development, distributed systems and cybersecurity, and I keep building my skills in AI and cloud.
+I'm a computer engineer who graduated from Ege University. I work on full stack development, distributed systems and cybersecurity, and I keep building my skills in AI and cloud.
 
-- **Baykar**, Backend Software Development: end-to-end encrypted messaging infrastructure
-- **Turkcell**, Cybersecurity R&D: a security portal, a captcha system, CBOM extraction and automation
-
-**Portfolio:** [muhammedorhantekin.github.io](https://muhammedorhantekin.github.io)
+Most recently, I worked on backend development at **Baykar** and cybersecurity R&D at **Turkcell**. You can find my full experience on my [portfolio](https://muhammedorhantekin.github.io/deneyim/).
 
 ## Projects
 
@@ -18,7 +15,7 @@ I'm a computer engineer who graduated from Ege University. I work on backend dev
 
 ## Technologies
 
-<img src="https://muhammedorhantekin.github.io/assets/github/tech.webp" alt="Java, Spring Boot, Go, Python, Kafka, PostgreSQL, MongoDB, Redis, Docker, Kubernetes, React, Node.js, TensorFlow, Spark, Linux, Git" width="100%">
+<img src="https://muhammedorhantekin.github.io/assets/github/tech-stack.webp" alt="Java, Python, Go, JavaScript, C# / .NET, Rust, HTML, CSS, Spring Boot, Node.js, FastAPI, React, TensorFlow, PyTorch, Pandas, Git, Kafka, Spark, Flink, Hadoop, PostgreSQL, MySQL, MongoDB, Redis, Docker, Kubernetes, Google Cloud, nginx, Linux, Kali Linux, Burp Suite, Wireshark" width="100%">
 
 ## Contact
 
