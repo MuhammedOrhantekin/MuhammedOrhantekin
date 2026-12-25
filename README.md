@@ -1,6 +1,6 @@
 <a href="https://muhammedorhantekin.github.io"><img src="https://muhammedorhantekin.github.io/assets/github/cover.webp" alt="Muhammed Orhantekin, Computer Engineer" width="100%"></a>
 
-I'm a computer engineer who graduated from Ege University. I work on full stack development, distributed systems and cybersecurity, and I keep building my skills in AI and cloud.
+I'm a computer engineer who graduated from Ege University. I work on full stack development and distributed systems, and I keep building my skills in AI, cybersecurity and cloud.
 
 Most recently, I worked on backend development at **Baykar** and cybersecurity R&D at **Turkcell**. You can find my full experience on my [portfolio](https://muhammedorhantekin.github.io/deneyim/).
 
